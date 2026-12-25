@@ -1,31 +1,4 @@
-"""
-@file ros_manager.py
-@author Naval Group
-@brief Core runtime orchestration for generic scenario simulations.
 
-@details
-This module manages the execution flow of simulations.
-
-It provides:
-- ROS 2 executor management with graceful shutdown
-- Agent initialization via `AgentsManager`
-- Pose monitoring for agent liveness tracking
-
-@note
-Designed to serve as the central runtime layer of the simulation system,
-coordinating agent management, monitoring, and performance evaluation.
-
-@version 0.1
-@date 2026-03-03
-
-This program and the accompanying materials are made available under the
-terms of the Eclipse Public License 2.0 which is available at:
-http://www.eclipse.org/legal/epl-2.0
-
-SPDX-License-Identifier: EPL-2.0
-
-Copyright (c) 2025 Naval Group
-"""
 
 import logging
 import threading
