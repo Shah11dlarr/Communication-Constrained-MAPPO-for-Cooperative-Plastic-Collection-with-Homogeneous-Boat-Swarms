@@ -1,34 +1,4 @@
-"""
-@file agent.py
-@author Naval Group
-@brief Generic base Agent class for LOTUSim simulations.
 
-@details
-This abstract Agent class provides the foundation for all simulation agents
-(e.g., Lrauv, BlueROV2). It encapsulates common ROS 2 node functionality, including:
-
-- MAS command creation/deletion (spawn/remove agents)
-- Sensor topic subscription and message buffering
-- Pose tracking and domain access
-- Periodic topic discovery and dynamic subscription
-- Basic control flow for pausing/resuming agents
-
-@note
-Designed to be subclassed for specialized agent types. Subclasses must implement
-the `lotus_param` method to provide XML configuration for thrusters, sensors, and
-xdyn parameters.
-
-@version 0.1
-@date 2026-03-04
-
-This program and the accompanying materials are made available under the
-terms of the Eclipse Public License 2.0 which is available at:
-http://www.eclipse.org/legal/epl-2.0
-
-SPDX-License-Identifier: EPL-2.0
-
-Copyright (c) 2025 Naval Group
-"""
 
 import time
 
