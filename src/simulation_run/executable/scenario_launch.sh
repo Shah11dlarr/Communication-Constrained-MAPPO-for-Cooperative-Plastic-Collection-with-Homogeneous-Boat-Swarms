@@ -1,27 +1,4 @@
 #!/bin/bash
-#
-# @file scenario_lotusim.sh
-# @author Naval Group
-# @brief Launcher script for Lotusim simulations with ROS2, XDyn, and Unity.
-#
-# @details
-# Automates the setup and execution of Lotusim scenarios:
-# - Cleans up old processes
-# - Sets environment variables, ROS_DOMAIN_ID and ROS_IP
-# - Launches XDyn agents with their YML configs
-# - Optionally starts ROS TCP Endpoint and Unity renderer
-# - Starts main Python simulation with debug mode support
-#
-# @version 0.1
-# @date 2026-04-08
-#
-# This program and the accompanying materials are made available under the
-# terms of the Eclipse Public License 2.0 which is available at:
-# http://www.eclipse.org/legal/epl-2.0
-#
-# SPDX-License-Identifier: EPL-2.0
-#
-#Copyright (c) 2025 Naval Group
 
 # ============================================================
 # Lotusim Launcher Script
