@@ -1,0 +1,190 @@
+{
+  "world_file": "defenseScenario.world",
+  "agents": {
+    "Lrauv": {
+      "nb_agents": 5,
+      "poses": [
+        [
+          -2513.0,
+          -2997.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2515.0,
+          -3000.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2513.0,
+          -3003.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2518.0,
+          -3003.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2518.0,
+          -2997.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Bluerov2_heavy": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          -3000.0,
+          -2500.0,
+          -50.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Mine": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          0.0,
+          0.0,
+          -100.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Pha": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          -3000.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Fremm": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          -400.0,
+          -4800.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Commando": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          -2000.0,
+          -2000.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Dtmb_hull": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          -2000.0,
+          -1500.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "Wamv": {
+      "nb_agents": 3,
+      "poses": [
+        [
+          -2000.0,
+          -1600.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2015.0,
+          -1600.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2030.0,
+          -1600.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": true
+    },
+    "X500": {
+      "nb_agents": 1,
+      "poses": [
+        [
+          20.0,
+          100.0,
+          20.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "model": "model.sdf",
+      "xdyn": false
+    }
+  },
+  "aerial_domain": true,
+  "renderer_unity": true
+}

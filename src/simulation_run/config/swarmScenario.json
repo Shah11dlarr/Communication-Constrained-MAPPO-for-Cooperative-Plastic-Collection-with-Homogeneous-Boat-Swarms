@@ -1,0 +1,17 @@
+{
+  "world_file": "defenseScenario.world",
+  "agents": {
+    "Wamv": {
+      "nb_agents": 3,
+      "poses": [
+        [-2000.0, -1600.0, 0.0, 0.0, 0.0, 0.0],
+        [-2010.0, -1600.0, 0.0, 0.0, 0.0, 0.0],
+        [-2020.0, -1600.0, 0.0, 0.0, 0.0, 0.0]
+      ],
+      "model": "model.sdf",
+      "xdyn": false
+    }
+  },
+  "aerial_domain": false,
+  "renderer_unity": true
+}

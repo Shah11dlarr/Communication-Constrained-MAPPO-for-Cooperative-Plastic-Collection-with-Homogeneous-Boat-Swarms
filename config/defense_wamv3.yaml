@@ -1,0 +1,80 @@
+name: DefenseWAMV3
+description: 3-agent WAM-V swarm scenario
+version: '0.1'
+author: IUB ROBOTICS
+tags:
+  - wamv
+  - swarm
+time_of_day: '14:00'
+date: '2024-01-15'
+reference_position:
+  latitude: 50.32879166666667
+  longitude: -4.195226666666667
+  altitude: 0.0
+environment:
+  atmosphere:
+    wind_speed: 5.0
+    wind_direction: 45.0
+    temperature: 15.0
+    pressure: 101325.0
+    humidity: 65.0
+  ocean:
+    sea_state: 2
+    wave_height: 0.5
+    wave_direction: 90.0
+    wave_period: 5.0
+    wave_spectrum: JONSWAP
+    current_speed: 0.3
+    current_direction: 180.0
+    water_temperature: 12.0
+    salinity: 35.0
+  visibility:
+    horizontal: 10000.0
+    vertical: 1000.0
+  weather: clear
+agents:
+  wamv0:
+    model: wamv
+    position:
+      latitude: 50.31440262
+      longitude: -4.22320233
+      altitude: 0.0
+    heading: 0.0
+    render_interface:
+      enabled: true
+      renderer_type: wamv
+    physics_interface:
+      init_domain: surface
+      domains:
+        - domain: surface
+          interface_type: Kinematic
+  wamv1:
+    model: wamv
+    position:
+      latitude: 50.31440262
+      longitude: -4.22341213
+      altitude: 0.0
+    heading: 0.0
+    render_interface:
+      enabled: true
+      renderer_type: wamv
+    physics_interface:
+      init_domain: surface
+      domains:
+        - domain: surface
+          interface_type: Kinematic
+  wamv2:
+    model: wamv
+    position:
+      latitude: 50.31440262
+      longitude: -4.22362193
+      altitude: 0.0
+    heading: 0.0
+    render_interface:
+      enabled: true
+      renderer_type: wamv
+    physics_interface:
+      init_domain: surface
+      domains:
+        - domain: surface
+          interface_type: Kinematic

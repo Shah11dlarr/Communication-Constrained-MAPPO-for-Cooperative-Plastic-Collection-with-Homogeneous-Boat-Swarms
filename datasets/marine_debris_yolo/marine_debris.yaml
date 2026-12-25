@@ -1,0 +1,9 @@
+path: /home/shahid/LOTUSim-generic-scenario/datasets/marine_debris_yolo
+train: images/train
+val: images/val
+names:
+  0: plastic_bottle
+  1: plastic_bag
+  2: plastic_wrapper
+  3: rock
+  4: fish
