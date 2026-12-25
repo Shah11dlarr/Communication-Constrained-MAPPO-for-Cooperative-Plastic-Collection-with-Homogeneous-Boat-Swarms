@@ -1,35 +1,7 @@
 #!/usr/bin/env python3
 """
 @file main.py
-@author Naval Group
-@brief Primary launcher for generic LOTUSim simulation scenarios.
 
-@details
-This script serves as the main entry point for launching LOTUSim scenario simulations.
-It provides the following key functionalities:
-
-- Loads user-defined JSON configuration files specifying world, agents, and simulation parameters.
-- Resolves configuration paths using ROS 2 package shares or fallback to local directories.
-- Sets up signal handling (graceful shutdown on Ctrl+C / SIGINT).
-- Parses agent definitions, SDFs, and simulation parameters.
-- Delegates simulation execution to `simulation_run.simulation_runner`.
-- Integrates configuration and SDF utilities via `simulation_run.utils`.
-
-@note
-Designed to be executed as the initial step of the simulation workflow.
-It initializes the simulation environment and hands off runtime management
-to the `simulation_run` subsystem.
-
-@version 0.1
-@date 2026-03-04
-
-This program and the accompanying materials are made available under the
-terms of the Eclipse Public License 2.0:
-http://www.eclipse.org/legal/epl-2.0
-
-SPDX-License-Identifier: EPL-2.0
-
-Copyright (c) 2025 Naval Group
 """
 
 
