@@ -1,28 +1,3 @@
-"""
-@file simulation_runner.py
-@author Naval Group
-@brief Manages the complete lifecycle of a Lotusim simulation.
-@details
-This module orchestrates the full simulation workflow for Lotusim environments, including:
-- Building and launching the simulation world.
-- Managing ROS 2 agent nodes and bridges.
-- Handling cleanup, process termination, and state resets.
-
-The script launches Lotusim in new GNOME terminal instances, initializes ROS 2 agents,
-and ensures that all processes are safely terminated upon simulation completion or interruption.
-
-@version 0.1
-@date 2026-03-04
-
-This program and the accompanying materials are made available under the
-terms of the Eclipse Public License 2.0 which is available at:
-http://www.eclipse.org/legal/epl-2.0
-
-SPDX-License-Identifier: EPL-2.0
-
-Copyright (c) 2025 Naval Group
-"""
-
 import logging
 import os
 import shutil
